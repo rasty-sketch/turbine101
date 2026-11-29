@@ -22,6 +22,9 @@ Here is a quick snapshot of what I've tackled so far:
 * [**Week 3 — Manual Minimal AMM**](manual_minimal_amm/)
   SPL Token swaps with handwritten pricing, LP deposits and withdrawals, and a treasury that collects swap fees. Built with **Rust** and **Anchor**, with **LiteSVM** tests for all four instructions.
 
+* [**Week 4 — Token-2022 Remittance Stablecoin (`token_22_challenge_q4`)**](token_22_challenge_q4/)
+  Token-2022 stablecoin mints stacking transfer fees, on-chain metadata, frozen-by-default KYC accounts, close authority, permanent delegate seizure, and manual-approval confidential transfers. Built with **Rust** and **Anchor**, tested with **LiteSVM**.
+
 ---
 
 ## 🚀 How to Run Any Project
