@@ -25,6 +25,9 @@ Here is a quick snapshot of what I've tackled so far:
 * [**Week 4 — Token-2022 Remittance Stablecoin (`token_22_challenge_q4`)**](token_22_challenge_q4/)
   Token-2022 stablecoin mints stacking transfer fees, on-chain metadata, frozen-by-default KYC accounts, close authority, permanent delegate seizure, and manual-approval confidential transfers. Built with **Rust** and **Anchor**, tested with **LiteSVM**.
 
+* [**Core NFT Staking**](nft-staking-core/)
+  NFT staking with reward claims, burn-to-earn, and a collection-wide staking count. Built with **Rust**, **Anchor**, and **Metaplex Core**.
+
 ---
 
 ## 🚀 How to Run Any Project
